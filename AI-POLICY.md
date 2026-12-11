@@ -103,9 +103,6 @@ messages is optional but encouraged. Do not submit contributions that attribute
 Generative AI tools as the author or co-author, and do not include commit
 trailers referencing Generative AI tools.
 
-If Cilium maintainers suspect Generative AI tooling without transparency or
-attribution, they may opt to reject the submission without discussion.
-
 ## DCO and Licensing
 
 The [Developer Certificate of Origin] (DCO) is required for contributions to
@@ -117,6 +114,18 @@ Foundation [Guidance Regarding Use of Generative AI Tools] provides a more
 detailed description of your obligations as a contributor. If you’re unsure
 about the licensing of code you created using Generative AI tools,
 **don’t submit it**.
+
+## Enforcement
+
+If you do not follow this policy, Cilium maintainers may:
+
+- Warn you about violations of the policy
+- Close your submission, with or without providing feedback
+- Ban you from submitting changes either temporarily or permanently.
+
+Individual subprojects may enforce these consequences at their discretion. We
+encourage reasonable and measured responses to violations of the policy, to be
+supervised by the Committer group.
 
 [AI Influence Level]: https://danielmiessler.com/blog/ai-influence-level-ail
 [Developer Certificate of Origin]: https://docs.cilium.io/en/stable/contributing/development/contributing_guide/#developer-s-certificate-of-origin
