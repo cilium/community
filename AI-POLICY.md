@@ -61,7 +61,8 @@ It is not acceptable to use Generative AI tools to:
 - Communicate in any Cilium community space with content that is substantially
   written using Generative AI tools. For example, it is not acceptable to send
   such text on Slack or GitHub, whether initiating or responding to discussion
-  with other community members.
+  with other community members. This includes pull request descriptions and
+  git commit messages.
 - Configure Generative AI tools that passively listen to community spaces
   including Slack and video calls. Do not configure an AI note taker to join
   a meeting instead of you joining; we want active participants in meetings.
