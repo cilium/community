@@ -87,9 +87,10 @@ facilitate those discussions. When communicating in a language you are not
 confident in, consider drafting your intended response and attempt to convey
 your ideas in the target language first. If you believe the ideas are not
 conveyed clearly, consider using translation tools (either non-generative or
-generative). Be aware that if you rely significantly on Generative AI for
-translation, this itself may inhibit communication due to limitations in
-Generative AI tooling.
+generative). Avoid Generative AI tools for translation where possible, but
+if you do use these tools, declare AI usage at the top of every message you
+send. For example, include the statement "This message was translated using
+Generative AI".
 
 ## Transparency & Attribution
 
