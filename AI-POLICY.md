@@ -51,8 +51,7 @@ These uses are acceptable provided you:
 - Take personal responsibility for the content, in the same way as if you
   authored the content without using Generative AI;
 - Ensure the output adheres to project guidelines and licensing requirements; and
-- Report the use of Generative AI tools for non-trivial preparation of
-  submissions (that is, at level 2 or higher on the [AI Influence Level]).
+- Report the use of Generative AI tools for preparation of all submissions.
 
 ## Unacceptable Use
 
@@ -94,14 +93,18 @@ Generative AI".
 
 ## Transparency & Attribution
 
-We generally expect contributors to declare when Generative AI was used to
-prepare a submission. For non-trivial text or code submissions (such as new
-features, documentation pages, complex design proposals), you should describe
-how Generative AI was used and explain the human review process applied. For
-trivial use of Generative AI (such as spelling check or simple autocomplete)
-you are not expected to declare use. Suspected use of Generative AI tooling
-without transparency may lead to submissions being closed or rejected without
-discussion.
+The Cilium project expects contributors to declare when you use Generative AI
+to prepare a submission. Describe how you used Generative AI and explain your
+own work involved in the contribution. Subprojects within the Cilium
+organization may apply stricter rules. A common pattern is to specify the
+[AI Influence Level] as text like `AIL:N` in the pull request description or
+as a label on the pull request. Specifying generative AI usage in commit
+messages is optional but encouraged. Do not submit contributions that attribute
+Generative AI tools as the author or co-author, and do not include commit
+trailers referencing Generative AI tools.
+
+If Cilium maintainers suspect Generative AI tooling without transparency or
+attribution, they may opt to reject the submission without discussion.
 
 ## DCO and Licensing
 
