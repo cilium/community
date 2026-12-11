@@ -62,6 +62,9 @@ It is not acceptable to use Generative AI tools to:
   written using Generative AI tools. For example, it is not acceptable to send
   such text on Slack or GitHub, whether initiating or responding to discussion
   with other community members.
+- Configure Generative AI tools that passively listen to community spaces
+  including Slack and video calls. Do not configure an AI note taker to join
+  a meeting instead of you joining; we want active participants in meetings.
 - Submit code, documentation, or discussion content that you have not reviewed
   in careful detail, including testing the content where applicable.
 - Rely solely or primarily on Generative AI output for technical problem
