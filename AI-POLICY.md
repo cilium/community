@@ -115,6 +115,16 @@ detailed description of your obligations as a contributor. If you’re unsure
 about the licensing of code you created using Generative AI tools,
 **don’t submit it**.
 
+## Contributor self-determination around usage
+
+Cilium has a diverse range of contributors from different backgrounds. This
+diversity provides valuable insight for making decisions within the project,
+but it means we may not all agree on how we use technologies like Generative AI.
+We believe that every contributor has a right to determine how they intend to
+use Generative AI within their own contribution process, including the choice
+to abstain from usage. Do not impose an expectation on others to engage with
+Generative AI content.
+
 ## Enforcement
 
 If you do not follow this policy, Cilium maintainers may:
