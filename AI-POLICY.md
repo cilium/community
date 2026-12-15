@@ -51,8 +51,7 @@ These uses are acceptable provided you:
 - Take personal responsibility for the content, in the same way as if you
   authored the content without using Generative AI;
 - Ensure the output adheres to project guidelines and licensing requirements; and
-- Report the use of Generative AI tools for non-trivial preparation of
-  submissions (that is, at level 2 or higher on the [AI Influence Level]).
+- Report the use of Generative AI tools for preparation of all submissions.
 
 ## Unacceptable Use
 
@@ -61,7 +60,11 @@ It is not acceptable to use Generative AI tools to:
 - Communicate in any Cilium community space with content that is substantially
   written using Generative AI tools. For example, it is not acceptable to send
   such text on Slack or GitHub, whether initiating or responding to discussion
-  with other community members.
+  with other community members. This includes pull request descriptions and
+  git commit messages.
+- Configure Generative AI tools that passively listen to community spaces
+  including Slack and video calls. Do not configure an AI note taker to join
+  a meeting instead of you joining; we want active participants in meetings.
 - Submit code, documentation, or discussion content that you have not reviewed
   in careful detail, including testing the content where applicable.
 - Rely solely or primarily on Generative AI output for technical problem
@@ -83,20 +86,22 @@ facilitate those discussions. When communicating in a language you are not
 confident in, consider drafting your intended response and attempt to convey
 your ideas in the target language first. If you believe the ideas are not
 conveyed clearly, consider using translation tools (either non-generative or
-generative). Be aware that if you rely significantly on Generative AI for
-translation, this itself may inhibit communication due to limitations in
-Generative AI tooling.
+generative). Avoid Generative AI tools for translation where possible, but
+if you do use these tools, declare AI usage at the top of every message you
+send. For example, include the statement "This message was translated using
+Generative AI".
 
 ## Transparency & Attribution
 
-We generally expect contributors to declare when Generative AI was used to
-prepare a submission. For non-trivial text or code submissions (such as new
-features, documentation pages, complex design proposals), you should describe
-how Generative AI was used and explain the human review process applied. For
-trivial use of Generative AI (such as spelling check or simple autocomplete)
-you are not expected to declare use. Suspected use of Generative AI tooling
-without transparency may lead to submissions being closed or rejected without
-discussion.
+The Cilium project expects contributors to declare when you use Generative AI
+to prepare a submission. Describe how you used Generative AI and explain your
+own work involved in the contribution. Subprojects within the Cilium
+organization may apply stricter rules. A common pattern is to specify the
+[AI Influence Level] as text like `AIL:N` in the pull request description or
+as a label on the pull request. Specifying generative AI usage in commit
+messages is optional but encouraged. Do not submit contributions that attribute
+Generative AI tools as the author or co-author, and do not include commit
+trailers referencing Generative AI tools.
 
 ## DCO and Licensing
 
@@ -109,6 +114,28 @@ Foundation [Guidance Regarding Use of Generative AI Tools] provides a more
 detailed description of your obligations as a contributor. If you’re unsure
 about the licensing of code you created using Generative AI tools,
 **don’t submit it**.
+
+## Contributor self-determination around usage
+
+Cilium has a diverse range of contributors from different backgrounds. This
+diversity provides valuable insight for making decisions within the project,
+but it means we may not all agree on how we use technologies like Generative AI.
+We believe that every contributor has a right to determine how they intend to
+use Generative AI within their own contribution process, including the choice
+to abstain from usage. Do not impose an expectation on others to engage with
+Generative AI content.
+
+## Enforcement
+
+If you do not follow this policy, Cilium maintainers may:
+
+- Warn you about violations of the policy
+- Close your submission, with or without providing feedback
+- Ban you from submitting changes either temporarily or permanently.
+
+Individual subprojects may enforce these consequences at their discretion. We
+encourage reasonable and measured responses to violations of the policy, to be
+supervised by the Committer group.
 
 [AI Influence Level]: https://danielmiessler.com/blog/ai-influence-level-ail
 [Developer Certificate of Origin]: https://docs.cilium.io/en/stable/contributing/development/contributing_guide/#developer-s-certificate-of-origin
